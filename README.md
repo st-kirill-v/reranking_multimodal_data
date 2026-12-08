@@ -11,7 +11,9 @@
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](pyproject.toml)
 [![Dataset](https://img.shields.io/badge/Dataset-DocBench-green)](#dataset--models)
 [![Task](https://img.shields.io/badge/Task-Multimodal%20Reranking-purple)](#project-overview)
-[![Paper](https://img.shields.io/badge/Paper-article__final.md-orange)](article_final.md)
+[![Paper](https://img.shields.io/badge/Paper-English_manuscript-orange)](manuscript/README.md)
+
+**Manuscript:** [Current English version and supplementary material](manuscript/README.md) · [Earlier Russian version](article_final.md)
 
 [![Research](https://img.shields.io/badge/Research-Controlled%20Evaluation-blue)](#основная-идея-исследования)
 [![Focus](https://img.shields.io/badge/Focus-Reranking%20Stage-purple)](#pipeline)
