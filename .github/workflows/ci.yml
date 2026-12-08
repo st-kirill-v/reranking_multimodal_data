@@ -10,6 +10,8 @@ jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      UV_PYTHON: "3.13"
 
     steps:
       - uses: actions/checkout@v4
@@ -17,11 +19,8 @@ jobs:
       - name: Install uv
         uses: astral-sh/setup-uv@v3
 
-      - name: Install pytest explicitly
-        run: |
-          uv add pytest --dev
-          uv run pytest --version
+      - name: Install locked dependencies
+        run: uv sync --locked --group dev
 
       - name: Run tests
-        run: |
-          uv run pytest tests/ -v
+        run: uv run --no-sync pytest tests/ -v
